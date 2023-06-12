@@ -1,0 +1,1 @@
+Please consult the pdf file with the [manual](https://github.com/andrmor/TPPTbuilder/blob/main/ManualTPPTbuilder.pdf)
